@@ -2,7 +2,7 @@
   "production": false,
   "authServer": {
     "issuer": "http://127.0.0.1:9000",
-    "clientId": "appointment-ui-client",
+    "clientId": "appointment-ui-dev",
     "redirectUri": "http://localhost:4200/callback",
     "postLogoutRedirectUri": "http://localhost:4200/account/sign-out",
     "scope": "openid profile email",
