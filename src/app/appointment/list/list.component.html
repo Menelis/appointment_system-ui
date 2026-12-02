@@ -113,10 +113,10 @@
             <td colspan="8">
               <ngb-pagination
                 [collectionSize]="
-                  pagedAppointmentResult?.page?.totalElements ?? 0
+                  (pagedAppointmentResult?.page?.totalElements ?? 0)
                 "
-                [page]="pagedAppointmentResult?.page?.number ?? 0 + 1"
-                [pageSize]="pagedAppointmentResult?.page?.size ?? 0"
+                [page]="(pagedAppointmentResult?.page?.number ?? 0) + 1"
+                [pageSize]="(pagedAppointmentResult?.page?.size ?? 0)"
                 (pageChange)="onPageSelectChange($event)"
               ></ngb-pagination>
             </td>
