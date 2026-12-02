@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:alpine3.22-perl
+FROM nginx/nginx-unprivileged:1.31.10-alpine3.24-perl
 
 COPY appointment_ui_nginx.config /etc/nginx/config.d/default.config
 

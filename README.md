@@ -95,19 +95,19 @@ configMap:
 
 ## Technology Stack
 
-- [Angular](https://v19.angular.dev/overview) 19.2.0
+- [Angular](https://angular.dev/overview) 21.2.27 (TypeScript 5.9.3)
   - Packages
-    - [Boostrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/) 5.3.8
+    - [Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/) 5.3.8
       - For responsive styling
-    - [Angular OAuth2 OIDC](https://www.npmjs.com/package/angular-oauth2-oidc/v/20.0.2) 20.0.2
+    - [Angular OAuth2 OIDC](https://www.npmjs.com/package/angular-oauth2-oidc/v/21.0.3) 21.0.3
       - Library to access Auth Server
     - [JWT Decode](https://www.npmjs.com/package/jwt-decode) 4.0.0
       - Decode tokens to extract claims
     - [Bootstrap Icons](https://www.npmjs.com/package/bootstrap-icons) 1.13.1
       - Package for icons
-    - [Sweet Alert 2](https://www.npmjs.com/package/sweetalert2) 11.26.3
+    - [SweetAlert2](https://www.npmjs.com/package/sweetalert2) 11.26.26
       - Package for confirmation modals
-    - [NG Bootstrap](https://www.npmjs.com/package/@ng-bootstrap/ng-bootstrap) 18.0.0
+    - [NG Bootstrap](https://www.npmjs.com/package/@ng-bootstrap/ng-bootstrap) 20.0.0
       - Package for Angular widgets like
         - Pagination
         - Datepicker

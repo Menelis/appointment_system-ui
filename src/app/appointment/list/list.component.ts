@@ -57,7 +57,6 @@ export class ListComponent implements OnInit {
       .subscribe({
         next: (response) => {
           this.pagedAppointmentResult = response;
-          console.log(JSON.stringify(response));
         },
         error: (error) => {},
       });
